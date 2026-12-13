@@ -1,4 +1,600 @@
-<!DOCTYPE html>
+<!DOCTYPE html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="The official professional platform of Moses Decontee Weah — educator, geographer, graphic designer and motivational speaker from Liberia.">
+<meta name="theme-color" content="#071a35">
+
+<title>Moses Decontee Weah | Official Professional Platform</title>
+
+<style>
+:root {
+  --navy: #071a35;
+  --blue: #102d50;
+  --gold: #e8b94f;
+  --white: #ffffff;
+  --light: #f3f6fa;
+  --text: #243247;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  line-height: 1.7;
+  background: var(--white);
+}
+
+header {
+  background: var(--navy);
+  color: white;
+  padding: 16px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 19px;
+  font-weight: bold;
+  color: var(--gold);
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.menu-btn {
+  display: none;
+  background: none;
+  color: white;
+  border: none;
+  font-size: 27px;
+}
+
+.hero {
+  min-height: 590px;
+  background: linear-gradient(120deg, #071a35, #173b62);
+  color: white;
+  padding: 100px 8%;
+  display: flex;
+  align-items: center;
+}
+
+.hero-content {
+  max-width: 800px;
+}
+
+.hero .small {
+  color: var(--gold);
+  letter-spacing: 3px;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 6vw, 65px);
+  line-height: 1.15;
+  margin: 20px 0;
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.hero p {
+  font-size: 18px;
+  max-width: 650px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 13px 25px;
+  background: var(--gold);
+  color: var(--navy);
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  margin: 5px;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+}
+
+section {
+  padding: 75px 8%;
+  scroll-margin-top: 75px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-title h2 {
+  color: var(--navy);
+  font-size: 32px;
+}
+
+.section-title p {
+  color: #697789;
+}
+
+.gold-line {
+  width: 65px;
+  height: 4px;
+  background: var(--gold);
+  margin: 12px auto;
+}
+
+.about {
+  background: var(--light);
+}
+
+.about-content {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+.about-content p {
+  margin-bottom: 15px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  padding: 27px;
+  border-radius: 9px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.07);
+  border-bottom: 3px solid var(--gold);
+}
+
+.card h3 {
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+
+.card .icon {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.education {
+  background: white;
+}
+
+.career {
+  background: var(--light);
+}
+
+.academy {
+  background: var(--navy);
+  color: white;
+}
+
+.academy .section-title h2,
+.academy .section-title p {
+  color: white;
+}
+
+.academy .card {
+  color: var(--text);
+}
+
+.portfolio {
+  background: white;
+}
+
+.technology {
+  background: var(--light);
+}
+
+.speaking {
+  background: white;
+}
+
+.projects {
+  background: var(--light);
+}
+
+.contact {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+}
+
+.contact .section-title h2,
+.contact .section-title p {
+  color: white;
+}
+
+.contact-details {
+  max-width: 650px;
+  margin: auto;
+}
+
+.contact-details p {
+  margin: 12px 0;
+}
+
+footer {
+  background: #041020;
+  color: white;
+  text-align: center;
+  padding: 25px 10px;
+  font-size: 13px;
+}
+
+footer span {
+  color: var(--gold);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
+
+@media(max-width: 850px) {
+  .menu-btn {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 65px;
+    left: 0;
+    width: 100%;
+    background: var(--navy);
+    flex-direction: column;
+    padding: 20px 6%;
+  }
+
+  nav.active {
+    display: flex;
+  }
+
+  nav a {
+    padding: 8px 0;
+  }
+
+  .hero {
+    padding: 75px 7%;
+  }
+
+  section {
+    padding: 60px 7%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">MOSES DWEAH</div>
+
+  <button class="menu-btn" onclick="toggleMenu()" aria-label="Open navigation menu">☰</button>
+
+  <nav id="navigation">
+    <a href="#home" onclick="closeMenu()">Home</a>
+    <a href="#about" onclick="closeMenu()">About</a>
+    <a href="#education" onclick="closeMenu()">Education</a>
+    <a href="#career" onclick="closeMenu()">Career</a>
+    <a href="#academy" onclick="closeMenu()">Academy</a>
+    <a href="#portfolio" onclick="closeMenu()">Portfolio</a>
+    <a href="#technology" onclick="closeMenu()">Technology</a>
+    <a href="#contact" onclick="closeMenu()">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<div class="hero" id="home">
+  <div class="hero-content">
+    <div class="small">WELCOME TO MY OFFICIAL PLATFORM</div>
+
+    <h1>Moses <span>Decontee</span> Weah</h1>
+
+    <p>
+      Educator | Geographer | Graphic Designer |
+      Motivational Speaker | Technology Enthusiast
+    </p>
+
+    <p>
+      Educating Minds. Inspiring Generations.
+      Transforming the Future.
+    </p>
+
+    <a href="#about" class="btn">Discover My Journey</a>
+    <a href="#contact" class="btn btn-outline">Connect With Me</a>
+  </div>
+</div>
+
+<section class="about" id="about">
+  <div class="section-title">
+    <h2>About Moses</h2>
+    <div class="gold-line"></div>
+    <p>My Story, Vision and Professional Identity</p>
+  </div>
+
+  <div class="about-content">
+    <p>
+      I am Moses Decontee Weah, a Liberian educator,
+      geography teacher, graphic designer and motivational
+      speaker committed to education, personal development
+      and positive social transformation.
+    </p>
+
+    <p>
+      My professional journey is driven by a passion for
+      teaching, creativity, technology and community
+      development. I believe education is a powerful tool
+      for unlocking human potential and building stronger
+      communities.
+    </p>
+
+    <p>
+      Through teaching, public speaking, creative work and
+      technology, I seek to inspire people to learn, grow
+      and contribute meaningfully to society.
+    </p>
+  </div>
+</section>
+
+<section class="education" id="education">
+  <div class="section-title">
+    <h2>Education & Qualifications</h2>
+    <div class="gold-line"></div>
+    <p>Academic Foundation and Professional Development</p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="icon">🎓</div>
+      <h3>BSc in Secondary Education</h3>
+      <p>United Methodist University, Monrovia, Liberia.</p>
+      <p>2017–2024</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">📚</div>
+      <h3>Associate Degree</h3>
+      <p>School Administration, LICOSESS Teachers' College.</p>
+      <p>2013–2014</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🏅</div>
+      <h3>C Certificate</h3>
+      <p>LICOSESS Teachers' College.</p>
+      <p>2010–2011</p>
+    </div>
+  </div>
+</section>
+
+<section class="career" id="career">
+  <div class="section-title">
+    <h2>Professional Career</h2>
+    <div class="gold-line"></div>
+    <p>My Journey in Education</p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <h3>D. Twe Memorial High School</h3>
+      <p>Geography Teacher</p>
+      <p>2024–Present</p>
+      <p>Monrovia Consolidated School System, Liberia.</p>
+    </div>
+
+    <div class="card">
+      <h3>St. Lawrence School</h3>
+      <p>Teaching Experience</p>
+      <p>2023–2024</p>
+    </div>
+
+    <div class="card">
+      <h3>Kpalleh Community School</h3>
+      <p>Teaching Experience</p>
+      <p>2021–2023</p>
+    </div>
+  </div>
+</section>
+
+<section class="academy" id="academy">
+  <div class="section-title">
+    <h2>Geography Academy</h2>
+    <div class="gold-line"></div>
+    <p>Knowledge, Learning and Discovery</p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="icon">🌍</div>
+      <h3>Physical Geography</h3>
+      <p>Explore the Earth, landforms, climate, oceans and natural processes.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🗺️</div>
+      <h3>Human Geography</h3>
+      <p>Learn about population, settlements, migration and human activities.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">📖</div>
+      <h3>Learning Resources</h3>
+      <p>Educational notes, classroom materials and geography learning activities.</p>
+    </div>
+  </div>
+</section>
+
+<section class="portfolio" id="portfolio">
+  <div class="section-title">
+    <h2>Graphic Design Portfolio</h2>
+    <div class="gold-line"></div>
+    <p>Creativity, Communication and Visual Excellence</p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="icon">🎨</div>
+      <h3>Graphic Design</h3>
+      <p>Creative visual communication and digital artwork.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🖼️</div>
+      <h3>Brand Identity</h3>
+      <p>Logos, branding concepts and professional designs.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">📢</div>
+      <h3>Advertising Design</h3>
+      <p>Promotional flyers, posters and visual campaigns.</p>
+    </div>
+  </div>
+</section>
+
+<section class="technology" id="technology">
+  <div class="section-title">
+    <h2>Technology & Innovation</h2>
+    <div class="gold-line"></div>
+    <p>Exploring Digital Skills and Emerging Technologies</p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Cybersecurity</h3>
+      <p>Developing knowledge in cybersecurity, network security and digital protection.</p>
+    </div>
+
+    <div class="card">
+      <h3>Digital Education</h3>
+      <p>Exploring technology-driven approaches to teaching and learning.</p>
+    </div>
+
+    <div class="card">
+      <h3>Software Development</h3>
+      <p>Exploring applications, digital platforms and practical technology solutions.</p>
+    </div>
+  </div>
+</section>
+
+<section class="speaking" id="speaking">
+  <div class="section-title">
+    <h2>Motivational Speaking</h2>
+    <div class="gold-line"></div>
+    <p>Inspiring People to Discover Their Potential</p>
+  </div>
+
+  <div class="about-content">
+    <p>
+      I believe that every individual has the potential
+      to grow, overcome challenges and make a difference.
+      Through motivational speaking and personal development
+      messages, I encourage people to pursue knowledge,
+      discipline, leadership and meaningful goals.
+    </p>
+  </div>
+</section>
+
+<section class="projects" id="projects">
+  <div class="section-title">
+    <h2>Projects & Entrepreneurship</h2>
+    <div class="gold-line"></div>
+    <p>Ideas, Enterprise and Community Development</p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Kru Fresh Mart & Detergent Center</h3>
+      <p>An entrepreneurial initiative focused on retail services and household cleaning products.</p>
+    </div>
+
+    <div class="card">
+      <h3>Community Development</h3>
+      <p>Promoting education, sanitation awareness and positive community initiatives.</p>
+    </div>
+
+    <div class="card">
+      <h3>Educational Innovation</h3>
+      <p>Exploring digital solutions that can improve educational administration and learning.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="section-title">
+    <h2>Connect With Me</h2>
+    <div class="gold-line"></div>
+    <p>Building Connections. Sharing Knowledge. Creating Opportunities.</p>
+  </div>
+
+  <div class="contact-details">
+    <p><strong>Name:</strong> Moses Decontee Weah</p>
+    <p><strong>Professional Base:</strong> Monrovia, Liberia</p>
+    <p><strong>Interests:</strong> Education, Geography, Design, Technology and Leadership</p>
+    <p>Professional contact details and social media links will be added here.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>© <span id="year"></span> <span>Moses Decontee Weah</span>.</p>
+  <p>Educating Minds. Inspiring Generations. Transforming the Future.</p>
+  <p>Official Professional Platform | Liberia</p>
+</footer>
+
+<script>
+function toggleMenu() {
+  document.getElementById("navigation").classList.toggle("active");
+}
+
+function closeMenu() {
+  document.getElementById("navigation").classList.remove("active");
+}
+
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
